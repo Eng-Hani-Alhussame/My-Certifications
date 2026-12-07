@@ -22,3 +22,11 @@ Certificate of attendance and participation in the scientific sessions of the 6t
 <img src="certificates/esmartta-2026-attendance.png" width="700">
 
 [View the PDF certificate](certificates/esmartta-2026-attendance.pdf) · [Open the original Google Drive file](https://drive.google.com/file/d/1MesWe4KOLypQFkgVWRjBHRJ6smRXolPl/view)
+
+## AI Fundamentals: Foundations for Understanding AI
+
+Issued by **IBM SkillsBuild** through Credly on **15 October 2026**. This credential covers foundational AI concepts, machine learning, neural networks, deep learning, AI ethics, and responsible use of AI tools.
+
+<img src="certificates/ai-fundamentals-credly.png" width="340">
+
+[Verify this badge on Credly](https://www.credly.com/badges/42b16b84-7ed3-444a-a46b-44be5ab0a2c8/linked_in_profile)
