@@ -1,15 +1,17 @@
 # My Certifications
 
-## Cisco
+## Cisco — Introduction to Cybersecurity
 
-### Introduction to Cybersecurity
+Issued by **Cisco** through Credly on **20 May 2026**. This student-level credential covers introductory cybersecurity concepts, cyber threats, vulnerabilities, threat detection and defense, privacy, and data confidentiality.
 
-<img src="introduction-to-cybersecurity.png" width="250">
+<img src="introduction-to-cybersecurity.png" width="340">
+
+[Verify this badge on Credly](https://www.credly.com/badges/dbc0e1f0-1d76-4473-8e75-d5ec598c0fda/linked_in)
 
 ## EF SET English Certificate
 
 **Score:** 67/100 — **C1 Advanced**  
-**Awarded:** 03 August 2026
+**Awarded:** 03 August 2026  
 
 <img src="certificates/ef-set-english-certificate.png" width="700">
 
