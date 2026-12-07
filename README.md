@@ -14,3 +14,11 @@
 <img src="certificates/ef-set-english-certificate.png" width="700">
 
 [View the PDF certificate](certificates/ef-set-english-certificate.pdf) · [Verify the certificate online](https://cert.efset.org/NZSZoX)
+
+## eSmarTA-2026 Attendance Certificate
+
+Certificate of attendance and participation in the scientific sessions of the 6th International Conference on Emerging Smart Technologies and Applications (eSmarTA-2026), held at Thamar University from 4–5 August 2026.
+
+<img src="certificates/esmartta-2026-attendance.png" width="700">
+
+[View the PDF certificate](certificates/esmartta-2026-attendance.pdf) · [Open the original Google Drive file](https://drive.google.com/file/d/1MesWe4KOLypQFkgVWRjBHRJ6smRXolPl/view)
