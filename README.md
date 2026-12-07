@@ -30,3 +30,11 @@ Issued by **IBM SkillsBuild** through Credly on **15 October 2026**. This creden
 <img src="certificates/ai-fundamentals-credly.png" width="340">
 
 [Verify this badge on Credly](https://www.credly.com/badges/42b16b84-7ed3-444a-a46b-44be5ab0a2c8/linked_in_profile)
+
+## HP LIFE — IT for Business Success
+
+Certificate of Completion issued by **HP LIFE** for successfully completing the online course **IT for Business Success**. The course covers choosing suitable technology for a business and integrating technology solutions effectively. Presented on **4 November 2026**.
+
+<img src="certificates/hp-life-it-for-business-success.png" width="700">
+
+[View the PDF certificate](certificates/hp-life-it-for-business-success.pdf) · [Verify the certificate online](https://www.life-global.org/certificate/01bfbd72-1be9-434c-b192-dea802de58ef)
